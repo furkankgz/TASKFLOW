@@ -8,8 +8,8 @@ TASKFLOW, ekiplerin görev oluşturmasını, görevleri çalışanlara atamasın
 
 - Node.js
 - Express.js
-- JavaScript
 - JSON
+- Postman
 
 ## Kurulum
 
