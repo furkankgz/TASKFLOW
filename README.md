@@ -81,7 +81,7 @@ Belirtilen görevi sistemden siler.
 
 ### 6. Görev Arama
 
-`GET /api/tasks/search?keyword=TASKFLOW`
+`GET /api/tasks/search?keyword=Postman`
 
 Başlık veya açıklama içerisinde belirtilen kelimeyi arar.
 
