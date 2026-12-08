@@ -29,8 +29,8 @@ TASKFLOW aşağıdaki temel özellikleri sunmaktadır:
 
 - Node.js
 - Express.js
-- JavaScript
 - JSON
+- Postman
 
 ## 5. Proje Yapısı
 
